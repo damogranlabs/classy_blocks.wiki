@@ -31,12 +31,12 @@ A quick overview of plans for near and farther future.
     - Laplacian smoothing after blockMesh is run, as a separate OpenFOAM application. This is a working attempt but needs some TLC: https://github.com/OpenEngineer/optiMesh. This has nothing to do with classy_blocks in particular but could be of great use to anyone in general. Also with such a tool on hand, precise blocking and cell counts would probably be much less important, thus saving the time on that kind of polishing.
  - **`refineWallLayer`** calculation. The inverted scenario where blockMesh would create a High-Re mesh and `refineWallLayer` would then create boundary layers. Cell size on wall would have to be calculated with regard to sum of added BL cells afterwards. The problem at the moment is that when projecting thin boundary layers to STL, high skewness and non-orthogonal faces/cells can be produced if STL is not fine enough. This would be a witty workaround, hopefully.
  
-# Tutorials and documentation
+## Tutorials and documentation
  - **More examples** (any requests?)
  - **Documentation** in code, especially for keyword arguments for grading and cell count. Currently implemented as `**kwargs` a couple of layers higher so IDEs can't tell the options. Also everything else needs more proper docstrings.
  - **Documentation on web** readthedocs.io or similar but at the moment the above option together with examples should be enough IMO.
 
-# Code Hygiene
+## Code Hygiene
  - **Type hinting**
  - **Structure of modules**; files are too long already but dividing them will make importing cumbersome. Should be resolvable with __init__ scripts
  - **More tests**, currently many features are untested, marked with `TODO: TEST`
