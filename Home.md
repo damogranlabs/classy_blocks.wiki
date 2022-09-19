@@ -19,6 +19,7 @@ A quick overview of plans for near and farther future.
 
 ### Convenience
  - **More debug options**. For a start, a connection between block and shape should be written to dict for easier location of failed blocks...
+ - **Block.offset()** for easier creation of layouts with boundary layers that don't propagate into domain
 
 ### Badassness
  - **Blocking optimization**, workflow approximately as follows:
